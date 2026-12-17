@@ -1,0 +1,163 @@
+qid,query,n_relevant,method,p@3,p@5,hit@5,r@5,rr
+q0,What are the common physical issues that someone with this rare bone disease experiences?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q0,What are the common physical issues that someone with this rare bone disease experiences?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q0,What are the common physical issues that someone with this rare bone disease experiences?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q1,Can a child get this illness if their mom and dad do not have any health problems?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q1,Can a child get this illness if their mom and dad do not have any health problems?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q1,Can a child get this illness if their mom and dad do not have any health problems?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q2,When should I be worried enough to see a doctor about my head pain?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q2,When should I be worried enough to see a doctor about my head pain?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q2,When should I be worried enough to see a doctor about my head pain?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q3,Where can I go to find out if I have this condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q3,Where can I go to find out if I have this condition?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q3,Where can I go to find out if I have this condition?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q4,Can I get this disease if my mom and dad do not have any signs of it?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q4,Can I get this disease if my mom and dad do not have any signs of it?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q4,Can I get this disease if my mom and dad do not have any signs of it?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q5,What are the common signs of having too much of this specific nutrient in my system?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q5,What are the common signs of having too much of this specific nutrient in my system?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q5,What are the common signs of having too much of this specific nutrient in my system?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q6,Are there many individuals living with this health issue?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q6,Are there many individuals living with this health issue?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q6,Are there many individuals living with this health issue?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q7,Can I pass this blood problem down to my kids?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q7,Can I pass this blood problem down to my kids?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q7,Can I pass this blood problem down to my kids?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q8,How do doctors remove these growths found inside my head?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q8,How do doctors remove these growths found inside my head?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q8,How do doctors remove these growths found inside my head?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q9,Where do these itchy skin spots usually show up on the body?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q9,Where do these itchy skin spots usually show up on the body?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q9,Where do these itchy skin spots usually show up on the body?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q10,How do doctors figure out if someone has this rare inherited health problem?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q10,How do doctors figure out if someone has this rare inherited health problem?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q10,How do doctors figure out if someone has this rare inherited health problem?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q11,How can I tell if a child has this specific brain condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q11,How can I tell if a child has this specific brain condition?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q11,How can I tell if a child has this specific brain condition?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q12,Why does the male organ become bent or curved?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q12,Why does the male organ become bent or curved?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q12,Why does the male organ become bent or curved?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q13,Can a high protein reading in my blood mean something other than a tumor?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q13,Can a high protein reading in my blood mean something other than a tumor?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q13,Can a high protein reading in my blood mean something other than a tumor?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q14,How can I stop these hard lumps from developing inside my body?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q14,How can I stop these hard lumps from developing inside my body?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q14,How can I stop these hard lumps from developing inside my body?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q15,How does air pollution affect my breathing health?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q15,How does air pollution affect my breathing health?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q15,How does air pollution affect my breathing health?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q16,How can I fix the problem where I cannot lift my toes while walking?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q16,How can I fix the problem where I cannot lift my toes while walking?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q16,How can I fix the problem where I cannot lift my toes while walking?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q17,How do doctors fix this dangerous reaction caused by psychiatric medication?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q17,How do doctors fix this dangerous reaction caused by psychiatric medication?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q17,How do doctors fix this dangerous reaction caused by psychiatric medication?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q18,Which kinds of people usually get these sicknesses?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q18,Which kinds of people usually get these sicknesses?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q18,Which kinds of people usually get these sicknesses?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q19,How can doctors help people who have very low levels of acid in their urine?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q19,How can doctors help people who have very low levels of acid in their urine?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q19,How can doctors help people who have very low levels of acid in their urine?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q20,How common is this specific type of renal illness?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q20,How common is this specific type of renal illness?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q20,How common is this specific type of renal illness?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q21,Which age groups are most likely to get this disease?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q21,Which age groups are most likely to get this disease?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q21,Which age groups are most likely to get this disease?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q22,How can I tell if I am not getting enough rest?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q22,How can I tell if I am not getting enough rest?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q22,How can I tell if I am not getting enough rest?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q23,Who pays for the science exploring these mini strokes?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q23,Who pays for the science exploring these mini strokes?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q23,Who pays for the science exploring these mini strokes?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q24,How does my body turn what I eat into waste?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q24,How does my body turn what I eat into waste?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q24,How does my body turn what I eat into waste?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q25,Why does this condition lead to harmful waste gathering inside my head?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q25,Why does this condition lead to harmful waste gathering inside my head?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q25,Why does this condition lead to harmful waste gathering inside my head?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q26,Are those small bumps under my eyes dangerous or a sign of an illness?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q26,Are those small bumps under my eyes dangerous or a sign of an illness?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q26,Are those small bumps under my eyes dangerous or a sign of an illness?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q27,How can my doctor tell if I have this skin condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q27,How can my doctor tell if I have this skin condition?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q27,How can my doctor tell if I have this skin condition?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q28,What causes this illness and how do doctors treat it?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q28,What causes this illness and how do doctors treat it?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q28,What causes this illness and how do doctors treat it?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q29,When should I go to the hospital if I have this type of lump?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q29,When should I go to the hospital if I have this type of lump?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q29,When should I go to the hospital if I have this type of lump?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q30,Why should I get a plan that covers my doctor visits?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q30,Why should I get a plan that covers my doctor visits?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q30,Why should I get a plan that covers my doctor visits?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q31,How can doctors help someone living with this brain condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q31,How can doctors help someone living with this brain condition?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q31,How can doctors help someone living with this brain condition?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q32,What foods should I avoid to manage this condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q32,What foods should I avoid to manage this condition?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q32,What foods should I avoid to manage this condition?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q33,Can I get tested using only one pee sample instead of saving everything for an entire day?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q33,Can I get tested using only one pee sample instead of saving everything for an entire day?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q33,Can I get tested using only one pee sample instead of saving everything for an entire day?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q34,Can I get this disease if nobody else in my family has ever had it?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q34,Can I get this disease if nobody else in my family has ever had it?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q34,Can I get this disease if nobody else in my family has ever had it?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q35,How can I tell if someone has this rare genetic health problem?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q35,How can I tell if someone has this rare genetic health problem?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q35,How can I tell if someone has this rare genetic health problem?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q36,What health problems will someone with this genetic condition have?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q36,What health problems will someone with this genetic condition have?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q36,What health problems will someone with this genetic condition have?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q37,Can doctors fix this condition completely?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q37,Can doctors fix this condition completely?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q37,Can doctors fix this condition completely?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q38,How do I know if someone has this health problem?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q38,How do I know if someone has this health problem?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q38,How do I know if someone has this health problem?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q39,Can my kids get this brain swelling if I have it?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q39,Can my kids get this brain swelling if I have it?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q39,Can my kids get this brain swelling if I have it?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q40,Why does my body have trouble getting rid of those fatty substances?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q40,Why does my body have trouble getting rid of those fatty substances?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q40,Why does my body have trouble getting rid of those fatty substances?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q41,What kind of physical problems should I expect if I have this rare health condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q41,What kind of physical problems should I expect if I have this rare health condition?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q41,What kind of physical problems should I expect if I have this rare health condition?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q42,Why does my body have bad responses to common things like snacks or furry animals?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q42,Why does my body have bad responses to common things like snacks or furry animals?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q42,Why does my body have bad responses to common things like snacks or furry animals?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q43,Can I get this disease from my mother and father if they are healthy?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q43,Can I get this disease from my mother and father if they are healthy?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q43,Can I get this disease from my mother and father if they are healthy?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q44,Why does this condition lead to seizures and other medical issues?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q44,Why does this condition lead to seizures and other medical issues?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q44,Why does this condition lead to seizures and other medical issues?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q45,How do inherited issues with your ticker affect how it moves oxygen throughout your body?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q45,How do inherited issues with your ticker affect how it moves oxygen throughout your body?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q45,How do inherited issues with your ticker affect how it moves oxygen throughout your body?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q46,Can I get this vision problem from my parents?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q46,Can I get this vision problem from my parents?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q46,Can I get this vision problem from my parents?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q47,Can I find out if I carry this condition before having a baby?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q47,Can I find out if I carry this condition before having a baby?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q47,Can I find out if I carry this condition before having a baby?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q48,Will this health issue eventually stop me from being able to walk on my own?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q48,Will this health issue eventually stop me from being able to walk on my own?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q48,Will this health issue eventually stop me from being able to walk on my own?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q49,How can a physician tell if I have this skin condition?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q49,How can a physician tell if I have this skin condition?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q49,How can a physician tell if I have this skin condition?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q50,How can I tell if I am developing bad eyesight issues?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q50,How can I tell if I am developing bad eyesight issues?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q50,How can I tell if I am developing bad eyesight issues?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q51,Can I pass this illness down to my children if it runs in my family?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q51,Can I pass this illness down to my children if it runs in my family?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q51,Can I pass this illness down to my children if it runs in my family?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q52,Can drugs make me lose my ability to hear?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q52,Can drugs make me lose my ability to hear?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q52,Can drugs make me lose my ability to hear?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q53,Can a person get this disease from their mom and dad if neither of them has it?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q53,Can a person get this disease from their mom and dad if neither of them has it?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q53,Can a person get this disease from their mom and dad if neither of them has it?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0

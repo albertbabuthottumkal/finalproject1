@@ -1,0 +1,58 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Influenza (Flu): Symptoms, Causes, and Care",
+    "topic": "Respiratory System",
+    "source": "WebMD Medical Reference Sample",
+    "content": "Influenza, commonly known as the flu, is a contagious respiratory illness caused by influenza viruses that infect the nose, throat, and sometimes the lungs. Symptoms typically begin suddenly and include high fever, chills, sore throat, severe body aches, fatigue, muscle weakness, and a dry cough.\n\nMost people recover from the flu within a few days to less than two weeks, but some people develop complications such as pneumonia, sinus infections, or bronchitis. High-risk groups include young children, elderly adults, pregnant women, and individuals with chronic health conditions.\n\nTreatment primarily involves rest, staying well-hydrated with fluids, and taking over-the-counter fever reducers such as acetaminophen or ibuprofen. Antiviral medications like oseltamivir (Tamiflu) may be prescribed by a physician if started within 48 hours of symptom onset."
+  },
+  {
+    "id": "doc_002",
+    "title": "Sore Throat (Pharyngitis): Causes and Home Remedies",
+    "topic": "ENT / Respiratory",
+    "source": "WebMD Medical Reference Sample",
+    "content": "A sore throat is pain, scratchiness, or irritation of the throat that often worsens when swallowing. The most common cause of pharyngitis is a viral infection, such as the common cold or flu. Viral sore throats usually clear up on their own with self-care.\n\nStrep throat (streptococcal infection) is a less common bacterial cause of sore throat that requires antibiotic treatment prescribed by a doctor to prevent complications like rheumatic fever. Symptoms of strep throat include sudden throat pain, painful swallowing, red swollen tonsils with white patches, fever, and swollen lymph nodes in the neck.\n\nSelf-care strategies include gargling with warm salt water, drinking warm tea with honey, using throat lozenges, keeping the throat moist using a cool-mist humidifier, and taking non-prescription pain relievers like ibuprofen."
+  },
+  {
+    "id": "doc_003",
+    "title": "Migraine Headaches: Symptoms, Triggers, and Relief",
+    "topic": "Neurology",
+    "source": "WebMD Medical Reference Sample",
+    "content": "A migraine is a neurological condition that causes moderate to severe throbbing pain, usually on one side of the head. It is often accompanied by nausea, vomiting, and extreme sensitivity to light and sound. Migraine attacks can last from several hours to three days.\n\nSome individuals experience sensory warning symptoms called an aura before or during a migraine. Aura signs include visual disturbances such as flashes of light, zigzag patterns, blind spots, or tingling sensations in the face or hand.\n\nCommon migraine triggers include emotional stress, hormonal changes in women, skipped meals, dehydration, lack of sleep, sensory stimuli like bright lights, and certain foods or food additives. Treatment involves preventive remedies, acute rescue treatments such as triptans, and resting in a quiet, dark room."
+  },
+  {
+    "id": "doc_004",
+    "title": "Type 2 Diabetes and Metformin Therapy",
+    "topic": "Endocrinology / Pharmacology",
+    "source": "WebMD Medical Reference Sample",
+    "content": "Type 2 diabetes is a chronic metabolic condition characterized by high blood glucose levels resulting from insulin resistance and insufficient insulin production. Over time, elevated blood sugar can damage blood vessels, nerves, kidneys, and eyes.\n\nMetformin is the first-line oral medication prescribed for managing Type 2 diabetes. It works by reducing the amount of glucose produced by the liver, improving insulin sensitivity in body tissues, and slowing intestinal absorption of sugar.\n\nCommon side effects of metformin include gastrointestinal symptoms such as mild nausea, abdominal discomfort, diarrhea, and loss of appetite. Taking metformin with meals helps minimize stomach distress. Patients taking metformin should have their kidney function checked periodically and monitor for signs of lactic acidosis."
+  },
+  {
+    "id": "doc_005",
+    "title": "Dehydration: Symptoms, Risks, and Oral Rehydration",
+    "topic": "General Medicine",
+    "source": "WebMD Medical Reference Sample",
+    "content": "Dehydration occurs when the body loses more fluids and electrolytes than it takes in, preventing organs and tissues from functioning normally. It can result from insufficient fluid intake, excessive sweating, high fever, severe vomiting, or acute diarrhea.\n\nEarly signs of dehydration include thirst, dark yellow urine, dry mouth, headache, dizziness, fatigue, and muscle cramps. Severe dehydration is a emergency condition manifested by sunken eyes, rapid heart rate, confusion, low blood pressure, and lack of urination.\n\nTreatment of mild to moderate dehydration involves drinking fluids containing electrolytes, such as oral rehydration solution (ORS), coconut water, or diluted electrolyte beverages. Plain water is beneficial, but rehydration salts ensure optimal sodium and potassium balance."
+  },
+  {
+    "id": "doc_006",
+    "title": "Chest Pain and Cardiac Triage Warning",
+    "topic": "Cardiology / Emergency Triage",
+    "source": "WebMD Medical Reference Sample",
+    "content": "Chest pain is a critical symptom that requires urgent evaluation. While chest discomfort can stem from non-cardiac issues like acid reflux, heartburn, muscle strain, or anxiety, it can also signify a life-threatening heart attack (myocardial infarction).\n\nRed-flag symptoms of a cardiac event include heavy pressure, squeezing, or crushing chest pain that radiates to the left arm, shoulder, neck, jaw, or back. Additional emergency warning signs include sudden severe shortness of breath, cold sweats, dizziness, weakness, or unexplained loss of consciousness.\n\nIf you or someone nearby experiences severe crushing chest pain accompanied by radiation to the arm/jaw or shortness of breath, call emergency medical services immediately (such as 911 or local emergency assistance). Do not attempt self-treatment or delay emergency care."
+  },
+  {
+    "id": "doc_007",
+    "title": "Hypertension (High Blood Pressure) Overview",
+    "topic": "Cardiology",
+    "source": "WebMD Medical Reference Sample",
+    "content": "Hypertension is a prevalent cardiovascular condition where the long-term force of blood against arterial walls is high enough to cause health problems like heart disease and stroke. It is frequently referred to as a silent killer because it rarely exhibits noticeable symptoms in early stages.\n\nWhen blood pressure reaches dangerously high levels (hypertensive crisis), individuals may experience severe headaches, blurred vision, chest discomfort, shortness of breath, and nosebleeds.\n\nManagement of high blood pressure involves lifestyle modifications including a low-sodium DASH diet, regular aerobic exercise, stress reduction, limiting alcohol consumption, maintaining a healthy weight, and taking antihypertensive medications like ACE inhibitors or calcium channel blockers as prescribed."
+  },
+  {
+    "id": "doc_008",
+    "title": "Asthma: Symptoms, Triggers, and Inhaler Management",
+    "topic": "Pulmonology",
+    "source": "WebMD Medical Reference Sample",
+    "content": "Asthma is a chronic respiratory condition characterized by inflammation and narrowing of the airways, leading to recurrent episodes of wheezing, shortness of breath, chest tightness, and coughing, especially at night or early morning.\n\nAsthma attacks can be triggered by airborne allergens like pollen, dust mites, pet dander, cold air, exercise, respiratory viral infections, smoke, and chemical fumes.\n\nManagement requires two types of inhalers: quick-relief rescue inhalers (such as albuterol) to rapidly relax airway muscles during acute attacks, and long-term controller inhalers (such as inhaled corticosteroids) to reduce airway inflammation continuously."
+  }
+]

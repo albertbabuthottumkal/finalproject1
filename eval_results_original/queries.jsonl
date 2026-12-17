@@ -1,0 +1,200 @@
+{"qid": "q0", "query": "What are the symptoms of Spondylometaphyseal dysplasia Algerian type ?", "relevant": ["hf_11062"], "chunk_id": "hf_11062", "overlap": 1.0}
+{"qid": "q1", "query": "Is aromatic l-amino acid decarboxylase deficiency inherited ?", "relevant": ["hf_1895"], "chunk_id": "hf_1895", "overlap": 1.0}
+{"qid": "q2", "query": "What is the outlook for Headache ?", "relevant": ["hf_426"], "chunk_id": "hf_426", "overlap": 1.0}
+{"qid": "q3", "query": "How to diagnose Axenfeld-Rieger syndrome type 1 ?", "relevant": ["hf_12745"], "chunk_id": "hf_12745", "overlap": 1.0}
+{"qid": "q4", "query": "Is IRAK-4 deficiency inherited ?", "relevant": ["hf_4840"], "chunk_id": "hf_4840", "overlap": 1.0}
+{"qid": "q5", "query": "What is (are) hypermethioninemia ?", "relevant": ["hf_4302"], "chunk_id": "hf_4302", "overlap": 1.0}
+{"qid": "q6", "query": "How many people are affected by corticosteroid-binding globulin deficiency ?", "relevant": ["hf_3908"], "chunk_id": "hf_3908", "overlap": 1.0}
+{"qid": "q7", "query": "Is essential thrombocythemia inherited ?", "relevant": ["hf_2405"], "chunk_id": "hf_2405", "overlap": 1.0}
+{"qid": "q8", "query": "What is (are) Craniopharyngioma ?", "relevant": ["hf_12662"], "chunk_id": "hf_12662", "overlap": 1.0}
+{"qid": "q9", "query": "What is (are) Psoriasis ?", "relevant": ["hf_1743"], "chunk_id": "hf_1743", "overlap": 1.0}
+{"qid": "q10", "query": "How to diagnose GM1 gangliosidosis ?", "relevant": ["hf_11674"], "chunk_id": "hf_11674", "overlap": 1.0}
+{"qid": "q11", "query": "What are the symptoms of Juvenile Huntington disease ?", "relevant": ["hf_12731"], "chunk_id": "hf_12731", "overlap": 1.0}
+{"qid": "q12", "query": "What causes Peyronie's Disease ?", "relevant": ["hf_9494"], "chunk_id": "hf_9494", "overlap": 1.0}
+{"qid": "q13", "query": "How to diagnose Prostate Cancer ?", "relevant": ["hf_1481"], "chunk_id": "hf_1481", "overlap": 1.0}
+{"qid": "q14", "query": "What to do for Kidney Stones in Adults ?", "relevant": ["hf_10255"], "chunk_id": "hf_10255", "overlap": 1.0}
+{"qid": "q15", "query": "Do you have information about Ozone", "relevant": ["hf_7451"], "chunk_id": "hf_7451", "overlap": 1.0}
+{"qid": "q16", "query": "What are the treatments for Foot Drop ?", "relevant": ["hf_537"], "chunk_id": "hf_537", "overlap": 1.0}
+{"qid": "q17", "query": "What are the treatments for Neuroleptic Malignant Syndrome ?", "relevant": ["hf_505"], "chunk_id": "hf_505", "overlap": 1.0}
+{"qid": "q18", "query": "What is (are) Leukemia ?", "relevant": ["hf_1594"], "chunk_id": "hf_1594", "overlap": 1.0}
+{"qid": "q19", "query": "What are the treatments for renal hypouricemia ?", "relevant": ["hf_3821"], "chunk_id": "hf_3821", "overlap": 1.0}
+{"qid": "q20", "query": "How many people are affected by uromodulin-associated kidney disease ?", "relevant": ["hf_4078"], "chunk_id": "hf_4078", "overlap": 1.0}
+{"qid": "q21", "query": "Who is at risk for Testicular Cancer? ?", "relevant": ["hf_8824"], "chunk_id": "hf_8824", "overlap": 1.0}
+{"qid": "q22", "query": "What are the symptoms of Sleep Deprivation and Deficiency ?", "relevant": ["hf_10446"], "chunk_id": "hf_10446", "overlap": 1.0}
+{"qid": "q23", "query": "what research (or clinical trials) is being done for Transient Ischemic Attack ?", "relevant": ["hf_451"], "chunk_id": "hf_451", "overlap": 1.0}
+{"qid": "q24", "query": "What is (are) Dumping Syndrome ?", "relevant": ["hf_9762"], "chunk_id": "hf_9762", "overlap": 1.0}
+{"qid": "q25", "query": "What are the genetic changes related to Lafora progressive myoclonus epilepsy ?", "relevant": ["hf_3469"], "chunk_id": "hf_3469", "overlap": 1.0}
+{"qid": "q26", "query": "What is (are) Syringoma ?", "relevant": ["hf_12327"], "chunk_id": "hf_12327", "overlap": 1.0}
+{"qid": "q27", "query": "How to diagnose Cutaneous mastocytosis ?", "relevant": ["hf_11234"], "chunk_id": "hf_11234", "overlap": 1.0}
+{"qid": "q28", "query": "What is (are) Multicentric Castleman Disease ?", "relevant": ["hf_12081"], "chunk_id": "hf_12081", "overlap": 1.0}
+{"qid": "q29", "query": "What are the complications of Inguinal Hernia ?", "relevant": ["hf_9487"], "chunk_id": "hf_9487", "overlap": 1.0}
+{"qid": "q30", "query": "Do you have information about Health Insurance", "relevant": ["hf_7412"], "chunk_id": "hf_7412", "overlap": 1.0}
+{"qid": "q31", "query": "What are the treatments for familial porencephaly ?", "relevant": ["hf_3856"], "chunk_id": "hf_3856", "overlap": 1.0}
+{"qid": "q32", "query": "What is (are) Wilson Disease ?", "relevant": ["hf_7898"], "chunk_id": "hf_7898", "overlap": 1.0}
+{"qid": "q33", "query": "How to diagnose Proteinuria ?", "relevant": ["hf_10235"], "chunk_id": "hf_10235", "overlap": 1.0}
+{"qid": "q34", "query": "Is Larsen syndrome inherited ?", "relevant": ["hf_4895"], "chunk_id": "hf_4895", "overlap": 1.0}
+{"qid": "q35", "query": "What are the symptoms of Syndactyly-polydactyly-earlobe syndrome ?", "relevant": ["hf_13864"], "chunk_id": "hf_13864", "overlap": 1.0}
+{"qid": "q36", "query": "What are the symptoms of Familial hyperinsulinism ?", "relevant": ["hf_14852"], "chunk_id": "hf_14852", "overlap": 1.0}
+{"qid": "q37", "query": "What are the treatments for Multiple System Atrophy with Orthostatic Hypotension ?", "relevant": ["hf_113"], "chunk_id": "hf_113", "overlap": 1.0}
+{"qid": "q38", "query": "What are the symptoms of Dihydropyrimidine dehydrogenase deficiency ?", "relevant": ["hf_13029"], "chunk_id": "hf_13029", "overlap": 1.0}
+{"qid": "q39", "query": "Is Hashimoto's encephalitis inherited ?", "relevant": ["hf_13805"], "chunk_id": "hf_13805", "overlap": 1.0}
+{"qid": "q40", "query": "What are the genetic changes related to cholesteryl ester storage disease ?", "relevant": ["hf_2764"], "chunk_id": "hf_2764", "overlap": 1.0}
+{"qid": "q41", "query": "What are the symptoms of Corneodermatoosseous syndrome ?", "relevant": ["hf_12028"], "chunk_id": "hf_12028", "overlap": 1.0}
+{"qid": "q42", "query": "What is (are) Allergy ?", "relevant": ["hf_7463"], "chunk_id": "hf_7463", "overlap": 1.0}
+{"qid": "q43", "query": "Is GM3 synthase deficiency inherited ?", "relevant": ["hf_6015"], "chunk_id": "hf_6015", "overlap": 1.0}
+{"qid": "q44", "query": "What are the genetic changes related to ring chromosome 20 syndrome ?", "relevant": ["hf_4889"], "chunk_id": "hf_4889", "overlap": 1.0}
+{"qid": "q45", "query": "What is (are) familial dilated cardiomyopathy ?", "relevant": ["hf_2687"], "chunk_id": "hf_2687", "overlap": 1.0}
+{"qid": "q46", "query": "Is choroideremia inherited ?", "relevant": ["hf_3765"], "chunk_id": "hf_3765", "overlap": 1.0}
+{"qid": "q47", "query": "How to diagnose Peters plus syndrome ?", "relevant": ["hf_13106"], "chunk_id": "hf_13106", "overlap": 1.0}
+{"qid": "q48", "query": "What is (are) inclusion body myopathy 2 ?", "relevant": ["hf_5952"], "chunk_id": "hf_5952", "overlap": 1.0}
+{"qid": "q49", "query": "What are the symptoms of Psoriasis ?", "relevant": ["hf_1738"], "chunk_id": "hf_1738", "overlap": 1.0}
+{"qid": "q50", "query": "What are the symptoms of Cataract ?", "relevant": ["hf_1577"], "chunk_id": "hf_1577", "overlap": 1.0}
+{"qid": "q51", "query": "Is Arts syndrome inherited ?", "relevant": ["hf_6720"], "chunk_id": "hf_6720", "overlap": 1.0}
+{"qid": "q52", "query": "What causes Hearing Loss ?", "relevant": ["hf_1647"], "chunk_id": "hf_1647", "overlap": 1.0}
+{"qid": "q53", "query": "Is laryngo-onycho-cutaneous syndrome inherited ?", "relevant": ["hf_6345"], "chunk_id": "hf_6345", "overlap": 1.0}
+{"qid": "q54", "query": "What are the symptoms of Loeys-Dietz syndrome ?", "relevant": ["hf_14491"], "chunk_id": "hf_14491", "overlap": 1.0}
+{"qid": "q55", "query": "What is (are) mucopolysaccharidosis type II ?", "relevant": ["hf_6082"], "chunk_id": "hf_6082", "overlap": 1.0}
+{"qid": "q56", "query": "How to prevent Polycythemia Vera ?", "relevant": ["hf_10474"], "chunk_id": "hf_10474", "overlap": 1.0}
+{"qid": "q57", "query": "Is infantile-onset ascending hereditary spastic paralysis inherited ?", "relevant": ["hf_4650"], "chunk_id": "hf_4650", "overlap": 1.0}
+{"qid": "q58", "query": "What is (are) Shapiro syndrome ?", "relevant": ["hf_13826"], "chunk_id": "hf_13826", "overlap": 1.0}
+{"qid": "q59", "query": "what research (or clinical trials) is being done for Tropical Spastic Paraparesis ?", "relevant": ["hf_743"], "chunk_id": "hf_743", "overlap": 1.0}
+{"qid": "q60", "query": "How to diagnose Charcot-Marie-Tooth disease type 2F ?", "relevant": ["hf_12551"], "chunk_id": "hf_12551", "overlap": 1.0}
+{"qid": "q61", "query": "What is (are) Insomnia ?", "relevant": ["hf_8066"], "chunk_id": "hf_8066", "overlap": 1.0}
+{"qid": "q62", "query": "What is (are) Wilson Disease ?", "relevant": ["hf_9342"], "chunk_id": "hf_9342", "overlap": 1.0}
+{"qid": "q63", "query": "What is (are) leukocyte adhesion deficiency type 1 ?", "relevant": ["hf_2137"], "chunk_id": "hf_2137", "overlap": 1.0}
+{"qid": "q64", "query": "What is (are) GLUT1 deficiency syndrome ?", "relevant": ["hf_6692"], "chunk_id": "hf_6692", "overlap": 1.0}
+{"qid": "q65", "query": "What is (are) High Blood Pressure ?", "relevant": ["hf_1344"], "chunk_id": "hf_1344", "overlap": 1.0}
+{"qid": "q66", "query": "What are the treatments for National Hormone and Pituitary Program (NHPP): Information for People Treated with Pituitary Human Growth Hormone (Comprehensive Report) ?", "relevant": ["hf_9605"], "chunk_id": "hf_9605", "overlap": 1.0}
+{"qid": "q67", "query": "What is (are) Char syndrome ?", "relevant": ["hf_5162"], "chunk_id": "hf_5162", "overlap": 1.0}
+{"qid": "q68", "query": "What causes Gerstmann-Straussler-Scheinker disease ?", "relevant": ["hf_14194"], "chunk_id": "hf_14194", "overlap": 1.0}
+{"qid": "q69", "query": "How to diagnose Heart Valve Disease ?", "relevant": ["hf_10882"], "chunk_id": "hf_10882", "overlap": 1.0}
+{"qid": "q70", "query": "What are the treatments for Diabetic Heart Disease ?", "relevant": ["hf_10716"], "chunk_id": "hf_10716", "overlap": 1.0}
+{"qid": "q71", "query": "What is (are) Brachydactyly type C ?", "relevant": ["hf_14725"], "chunk_id": "hf_14725", "overlap": 1.0}
+{"qid": "q72", "query": "What is (are) Turner syndrome ?", "relevant": ["hf_6392"], "chunk_id": "hf_6392", "overlap": 1.0}
+{"qid": "q73", "query": "What causes Glomerular Diseases ?", "relevant": ["hf_10032"], "chunk_id": "hf_10032", "overlap": 1.0}
+{"qid": "q74", "query": "How many people are affected by essential pentosuria ?", "relevant": ["hf_3353"], "chunk_id": "hf_3353", "overlap": 1.0}
+{"qid": "q75", "query": "What are the symptoms of Bartter syndrome ?", "relevant": ["hf_12135"], "chunk_id": "hf_12135", "overlap": 1.0}
+{"qid": "q76", "query": "What is (are) Stroke ?", "relevant": ["hf_1192"], "chunk_id": "hf_1192", "overlap": 1.0}
+{"qid": "q77", "query": "What are the treatments for Megalencephaly ?", "relevant": ["hf_785"], "chunk_id": "hf_785", "overlap": 1.0}
+{"qid": "q78", "query": "What causes Primrose syndrome ?", "relevant": ["hf_11421"], "chunk_id": "hf_11421", "overlap": 1.0}
+{"qid": "q79", "query": "What are the treatments for Stve-Wiedemann syndrome ?", "relevant": ["hf_3991"], "chunk_id": "hf_3991", "overlap": 1.0}
+{"qid": "q80", "query": "What are the symptoms of Feingold syndrome ?", "relevant": ["hf_13263"], "chunk_id": "hf_13263", "overlap": 1.0}
+{"qid": "q81", "query": "How many people are affected by autoimmune Addison disease ?", "relevant": ["hf_5093"], "chunk_id": "hf_5093", "overlap": 1.0}
+{"qid": "q82", "query": "What are the symptoms of Parkinson's Disease ?", "relevant": ["hf_1361"], "chunk_id": "hf_1361", "overlap": 1.0}
+{"qid": "q83", "query": "What are the symptoms of ADULT syndrome ?", "relevant": ["hf_14620"], "chunk_id": "hf_14620", "overlap": 1.0}
+{"qid": "q84", "query": "What are the treatments for uromodulin-associated kidney disease ?", "relevant": ["hf_4081"], "chunk_id": "hf_4081", "overlap": 1.0}
+{"qid": "q85", "query": "What are the symptoms of Catecholaminergic polymorphic ventricular tachycardia ?", "relevant": ["hf_14803"], "chunk_id": "hf_14803", "overlap": 1.0}
+{"qid": "q86", "query": "How to diagnose Osteoporosis ?", "relevant": ["hf_1718"], "chunk_id": "hf_1718", "overlap": 1.0}
+{"qid": "q87", "query": "How many people are affected by recombinant 8 syndrome ?", "relevant": ["hf_6723"], "chunk_id": "hf_6723", "overlap": 1.0}
+{"qid": "q88", "query": "What are the treatments for ring chromosome 20 syndrome ?", "relevant": ["hf_4891"], "chunk_id": "hf_4891", "overlap": 1.0}
+{"qid": "q89", "query": "What is (are) Connective Tissue Disorders ?", "relevant": ["hf_7967"], "chunk_id": "hf_7967", "overlap": 1.0}
+{"qid": "q90", "query": "What is (are) Oral leukoplakia ?", "relevant": ["hf_11000"], "chunk_id": "hf_11000", "overlap": 1.0}
+{"qid": "q91", "query": "What are the symptoms of Naegeli syndrome ?", "relevant": ["hf_14272"], "chunk_id": "hf_14272", "overlap": 1.0}
+{"qid": "q92", "query": "What are the genetic changes related to cap myopathy ?", "relevant": ["hf_6449"], "chunk_id": "hf_6449", "overlap": 1.0}
+{"qid": "q93", "query": "What are the genetic changes related to Klippel-Trenaunay syndrome ?", "relevant": ["hf_2819"], "chunk_id": "hf_2819", "overlap": 1.0}
+{"qid": "q94", "query": "How many people are affected by adenosine monophosphate deaminase deficiency ?", "relevant": ["hf_6543"], "chunk_id": "hf_6543", "overlap": 1.0}
+{"qid": "q95", "query": "What are the treatments for Weaver syndrome ?", "relevant": ["hf_6281"], "chunk_id": "hf_6281", "overlap": 1.0}
+{"qid": "q96", "query": "Is abetalipoproteinemia inherited ?", "relevant": ["hf_3660"], "chunk_id": "hf_3660", "overlap": 1.0}
+{"qid": "q97", "query": "What are the symptoms of Fanconi like syndrome ?", "relevant": ["hf_11567"], "chunk_id": "hf_11567", "overlap": 1.0}
+{"qid": "q98", "query": "What are the genetic changes related to fibrochondrogenesis ?", "relevant": ["hf_4694"], "chunk_id": "hf_4694", "overlap": 1.0}
+{"qid": "q99", "query": "What is (are) Cap myopathy ?", "relevant": ["hf_12089"], "chunk_id": "hf_12089", "overlap": 1.0}
+{"qid": "q100", "query": "What are the symptoms of Muscular dystrophy, congenital, merosin-positive ?", "relevant": ["hf_11786"], "chunk_id": "hf_11786", "overlap": 1.0}
+{"qid": "q101", "query": "What is (are) Pulmonary alveolar proteinosis acquired ?", "relevant": ["hf_11204"], "chunk_id": "hf_11204", "overlap": 1.0}
+{"qid": "q102", "query": "How to diagnose Peripheral Arterial Disease (P.A.D.) ?", "relevant": ["hf_1222"], "chunk_id": "hf_1222", "overlap": 1.0}
+{"qid": "q103", "query": "What causes Sleep Apnea ?", "relevant": ["hf_10563"], "chunk_id": "hf_10563", "overlap": 1.0}
+{"qid": "q104", "query": "What are the symptoms of Nodular nonsuppurative panniculitis ?", "relevant": ["hf_10987"], "chunk_id": "hf_10987", "overlap": 1.0}
+{"qid": "q105", "query": "Is Duane-radial ray syndrome inherited ?", "relevant": ["hf_2970"], "chunk_id": "hf_2970", "overlap": 1.0}
+{"qid": "q106", "query": "What are the symptoms of Urine Blockage in Newborns ?", "relevant": ["hf_9307"], "chunk_id": "hf_9307", "overlap": 1.0}
+{"qid": "q107", "query": "What are the symptoms of Split hand foot malformation ?", "relevant": ["hf_12542"], "chunk_id": "hf_12542", "overlap": 1.0}
+{"qid": "q108", "query": "Is essential tremor inherited ?", "relevant": ["hf_4300"], "chunk_id": "hf_4300", "overlap": 1.0}
+{"qid": "q109", "query": "What are the genetic changes related to Weyers acrofacial dysostosis ?", "relevant": ["hf_2834"], "chunk_id": "hf_2834", "overlap": 1.0}
+{"qid": "q110", "query": "What is (are) Sexual Assault ?", "relevant": ["hf_8112"], "chunk_id": "hf_8112", "overlap": 1.0}
+{"qid": "q111", "query": "What are the genetic changes related to familial paroxysmal nonkinesigenic dyskinesia ?", "relevant": ["hf_6709"], "chunk_id": "hf_6709", "overlap": 1.0}
+{"qid": "q112", "query": "What is (are) Stickler syndrome ?", "relevant": ["hf_4747"], "chunk_id": "hf_4747", "overlap": 1.0}
+{"qid": "q113", "query": "What are the symptoms of Paroxysmal cold hemoglobinuria ?", "relevant": ["hf_11071"], "chunk_id": "hf_11071", "overlap": 1.0}
+{"qid": "q114", "query": "What are the symptoms of Johnston Aarons Schelley syndrome ?", "relevant": ["hf_11862"], "chunk_id": "hf_11862", "overlap": 1.0}
+{"qid": "q115", "query": "What to do for Foodborne Illnesses ?", "relevant": ["hf_9691"], "chunk_id": "hf_9691", "overlap": 1.0}
+{"qid": "q116", "query": "What are the genetic changes related to Blau syndrome ?", "relevant": ["hf_3839"], "chunk_id": "hf_3839", "overlap": 1.0}
+{"qid": "q117", "query": "What are the treatments for Tietze syndrome ?", "relevant": ["hf_11804"], "chunk_id": "hf_11804", "overlap": 1.0}
+{"qid": "q118", "query": "What are the genetic changes related to spinal muscular atrophy with respiratory distress type 1 ?", "relevant": ["hf_5729"], "chunk_id": "hf_5729", "overlap": 1.0}
+{"qid": "q119", "query": "What is (are) Familial hemiplegic migraine ?", "relevant": ["hf_14415"], "chunk_id": "hf_14415", "overlap": 1.0}
+{"qid": "q120", "query": "What are the symptoms of Hypertrichosis lanuginosa congenita ?", "relevant": ["hf_13186"], "chunk_id": "hf_13186", "overlap": 1.0}
+{"qid": "q121", "query": "What are the treatments for FG syndrome ?", "relevant": ["hf_13311"], "chunk_id": "hf_13311", "overlap": 1.0}
+{"qid": "q122", "query": "What is the outlook for Polymyositis ?", "relevant": ["hf_958"], "chunk_id": "hf_958", "overlap": 1.0}
+{"qid": "q123", "query": "How many people are affected by MECP2 duplication syndrome ?", "relevant": ["hf_4013"], "chunk_id": "hf_4013", "overlap": 1.0}
+{"qid": "q124", "query": "What are the treatments for Potocki-Shaffer syndrome ?", "relevant": ["hf_14068"], "chunk_id": "hf_14068", "overlap": 1.0}
+{"qid": "q125", "query": "What is (are) Generalized Gangliosidoses ?", "relevant": ["hf_544"], "chunk_id": "hf_544", "overlap": 1.0}
+{"qid": "q126", "query": "What are the symptoms of Aicardi-Goutieres syndrome type 3 ?", "relevant": ["hf_13792"], "chunk_id": "hf_13792", "overlap": 1.0}
+{"qid": "q127", "query": "Is erythrokeratodermia variabilis et progressiva inherited ?", "relevant": ["hf_5570"], "chunk_id": "hf_5570", "overlap": 1.0}
+{"qid": "q128", "query": "Is ALG6-congenital disorder of glycosylation inherited ?", "relevant": ["hf_7100"], "chunk_id": "hf_7100", "overlap": 1.0}
+{"qid": "q129", "query": "What are the treatments for spastic paraplegia type 31 ?", "relevant": ["hf_4706"], "chunk_id": "hf_4706", "overlap": 1.0}
+{"qid": "q130", "query": "What is (are) Anxiety Disorders ?", "relevant": ["hf_1137"], "chunk_id": "hf_1137", "overlap": 1.0}
+{"qid": "q131", "query": "What are the treatments for acatalasemia ?", "relevant": ["hf_3686"], "chunk_id": "hf_3686", "overlap": 1.0}
+{"qid": "q132", "query": "What causes Medullary Sponge Kidney ?", "relevant": ["hf_9860"], "chunk_id": "hf_9860", "overlap": 1.0}
+{"qid": "q133", "query": "What are the treatments for Limited cutaneous systemic sclerosis ?", "relevant": ["hf_14969"], "chunk_id": "hf_14969", "overlap": 1.0}
+{"qid": "q134", "query": "What is (are) Spinocerebellar ataxia 15 ?", "relevant": ["hf_12358"], "chunk_id": "hf_12358", "overlap": 1.0}
+{"qid": "q135", "query": "What are the treatments for phosphoglycerate mutase deficiency ?", "relevant": ["hf_5556"], "chunk_id": "hf_5556", "overlap": 1.0}
+{"qid": "q136", "query": "What is (are) congenital plasminogen deficiency ?", "relevant": ["hf_3717"], "chunk_id": "hf_3717", "overlap": 1.0}
+{"qid": "q137", "query": "What are the symptoms of Weyers ulnar ray/oligodactyly syndrome ?", "relevant": ["hf_11325"], "chunk_id": "hf_11325", "overlap": 1.0}
+{"qid": "q138", "query": "What is (are) Childhood Central Nervous System Embryonal Tumors ?", "relevant": ["hf_8724"], "chunk_id": "hf_8724", "overlap": 1.0}
+{"qid": "q139", "query": "How many people are affected by cold-induced sweating syndrome ?", "relevant": ["hf_7003"], "chunk_id": "hf_7003", "overlap": 1.0}
+{"qid": "q140", "query": "What are the symptoms of Frias syndrome ?", "relevant": ["hf_11119"], "chunk_id": "hf_11119", "overlap": 1.0}
+{"qid": "q141", "query": "Do you have information about Tsunamis", "relevant": ["hf_8056"], "chunk_id": "hf_8056", "overlap": 1.0}
+{"qid": "q142", "query": "What are the genetic changes related to glycogen storage disease type IV ?", "relevant": ["hf_2464"], "chunk_id": "hf_2464", "overlap": 1.0}
+{"qid": "q143", "query": "What are the treatments for Stevens-Johnson syndrome/toxic epidermal necrolysis ?", "relevant": ["hf_4656"], "chunk_id": "hf_4656", "overlap": 1.0}
+{"qid": "q144", "query": "What are the treatments for essential thrombocythemia ?", "relevant": ["hf_2406"], "chunk_id": "hf_2406", "overlap": 1.0}
+{"qid": "q145", "query": "How many people are affected by 5-alpha reductase deficiency ?", "relevant": ["hf_4333"], "chunk_id": "hf_4333", "overlap": 1.0}
+{"qid": "q146", "query": "What is (are) WaterhouseFriderichsen syndrome ?", "relevant": ["hf_12801"], "chunk_id": "hf_12801", "overlap": 1.0}
+{"qid": "q147", "query": "What are the symptoms of Dumping Syndrome ?", "relevant": ["hf_9764"], "chunk_id": "hf_9764", "overlap": 1.0}
+{"qid": "q148", "query": "What to do for Growth Failure in Children with Chronic Kidney Disease ?", "relevant": ["hf_9388"], "chunk_id": "hf_9388", "overlap": 1.0}
+{"qid": "q149", "query": "Is heterotaxy syndrome inherited ?", "relevant": ["hf_4620"], "chunk_id": "hf_4620", "overlap": 1.0}
+{"qid": "q150", "query": "What is (are) Wyburn Mason's syndrome ?", "relevant": ["hf_12835"], "chunk_id": "hf_12835", "overlap": 1.0}
+{"qid": "q151", "query": "What causes Kidney Dysplasia ?", "relevant": ["hf_10155"], "chunk_id": "hf_10155", "overlap": 1.0}
+{"qid": "q152", "query": "Do you have information about Antioxidants", "relevant": ["hf_7558"], "chunk_id": "hf_7558", "overlap": 1.0}
+{"qid": "q153", "query": "What causes What I need to know about Diverticular Disease ?", "relevant": ["hf_10137"], "chunk_id": "hf_10137", "overlap": 1.0}
+{"qid": "q154", "query": "Is GM1 gangliosidosis inherited ?", "relevant": ["hf_7070"], "chunk_id": "hf_7070", "overlap": 1.0}
+{"qid": "q155", "query": "What is (are) bradyopsia ?", "relevant": ["hf_6397"], "chunk_id": "hf_6397", "overlap": 1.0}
+{"qid": "q156", "query": "How many people are affected by juvenile myoclonic epilepsy ?", "relevant": ["hf_3833"], "chunk_id": "hf_3833", "overlap": 1.0}
+{"qid": "q157", "query": "Is cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy inherited ?", "relevant": ["hf_2380"], "chunk_id": "hf_2380", "overlap": 1.0}
+{"qid": "q158", "query": "what research (or clinical trials) is being done for Pancreatic Cancer ?", "relevant": ["hf_8896"], "chunk_id": "hf_8896", "overlap": 1.0}
+{"qid": "q159", "query": "What are the symptoms of Male Breast Cancer ?", "relevant": ["hf_8628"], "chunk_id": "hf_8628", "overlap": 1.0}
+{"qid": "q160", "query": "What are the treatments for Skin Cancer ?", "relevant": ["hf_1547"], "chunk_id": "hf_1547", "overlap": 1.0}
+{"qid": "q161", "query": "What are the symptoms of Microcystic adnexal carcinoma ?", "relevant": ["hf_12978"], "chunk_id": "hf_12978", "overlap": 1.0}
+{"qid": "q162", "query": "what research (or clinical trials) is being done for Diabetic Neuropathy ?", "relevant": ["hf_807"], "chunk_id": "hf_807", "overlap": 1.0}
+{"qid": "q163", "query": "What is (are) Hemangioma thrombocytopenia syndrome ?", "relevant": ["hf_14715"], "chunk_id": "hf_14715", "overlap": 1.0}
+{"qid": "q164", "query": "Is bladder cancer inherited ?", "relevant": ["hf_1865"], "chunk_id": "hf_1865", "overlap": 1.0}
+{"qid": "q165", "query": "What are the genetic changes related to factor XIII deficiency ?", "relevant": ["hf_2639"], "chunk_id": "hf_2639", "overlap": 1.0}
+{"qid": "q166", "query": "How to diagnose Cardiogenic Shock ?", "relevant": ["hf_10863"], "chunk_id": "hf_10863", "overlap": 1.0}
+{"qid": "q167", "query": "What are the treatments for infantile neuroaxonal dystrophy ?", "relevant": ["hf_2771"], "chunk_id": "hf_2771", "overlap": 1.0}
+{"qid": "q168", "query": "What is (are) Klinefelter syndrome ?", "relevant": ["hf_13579"], "chunk_id": "hf_13579", "overlap": 1.0}
+{"qid": "q169", "query": "What is (are) Nuclear Gene-Encoded Leigh Syndrome ?", "relevant": ["hf_11736"], "chunk_id": "hf_11736", "overlap": 1.0}
+{"qid": "q170", "query": "What is (are) Genetic Disorders ?", "relevant": ["hf_7455"], "chunk_id": "hf_7455", "overlap": 1.0}
+{"qid": "q171", "query": "What is (are) Pregnancy and Thyroid Disease ?", "relevant": ["hf_10352"], "chunk_id": "hf_10352", "overlap": 1.0}
+{"qid": "q172", "query": "What causes Low Vision ?", "relevant": ["hf_1092"], "chunk_id": "hf_1092", "overlap": 1.0}
+{"qid": "q173", "query": "Is Lesch-Nyhan syndrome inherited ?", "relevant": ["hf_6810"], "chunk_id": "hf_6810", "overlap": 1.0}
+{"qid": "q174", "query": "Is triple X syndrome inherited ?", "relevant": ["hf_6750"], "chunk_id": "hf_6750", "overlap": 1.0}
+{"qid": "q175", "query": "What is (are) What I need to know about Interstitial Cystitis/Painful Bladder Syndrome ?", "relevant": ["hf_10344"], "chunk_id": "hf_10344", "overlap": 1.0}
+{"qid": "q176", "query": "Do you have information about Premature Babies", "relevant": ["hf_8207"], "chunk_id": "hf_8207", "overlap": 1.0}
+{"qid": "q177", "query": "What is (are) Parasites - Trichuriasis (also known as Whipworm Infection) ?", "relevant": ["hf_9224"], "chunk_id": "hf_9224", "overlap": 1.0}
+{"qid": "q178", "query": "What are the genetic changes related to MPV17-related hepatocerebral mitochondrial DNA depletion syndrome ?", "relevant": ["hf_4419"], "chunk_id": "hf_4419", "overlap": 1.0}
+{"qid": "q179", "query": "What is (are) Anemia of Inflammation and Chronic Disease ?", "relevant": ["hf_9627"], "chunk_id": "hf_9627", "overlap": 1.0}
+{"qid": "q180", "query": "What are the symptoms of Von Hippel-Lindau disease ?", "relevant": ["hf_14710"], "chunk_id": "hf_14710", "overlap": 1.0}
+{"qid": "q181", "query": "What is the outlook for Central Cord Syndrome ?", "relevant": ["hf_198"], "chunk_id": "hf_198", "overlap": 1.0}
+{"qid": "q182", "query": "What are the symptoms of Short stature syndrome, Brussels type ?", "relevant": ["hf_11732"], "chunk_id": "hf_11732", "overlap": 1.0}
+{"qid": "q183", "query": "What causes Bronchiolitis obliterans organizing pneumonia ?", "relevant": ["hf_12404"], "chunk_id": "hf_12404", "overlap": 1.0}
+{"qid": "q184", "query": "Is carnitine palmitoyltransferase I deficiency inherited ?", "relevant": ["hf_1950"], "chunk_id": "hf_1950", "overlap": 1.0}
+{"qid": "q185", "query": "What is (are) Emanuel syndrome ?", "relevant": ["hf_11756"], "chunk_id": "hf_11756", "overlap": 1.0}
+{"qid": "q186", "query": "How many people are affected by Zollinger-Ellison Syndrome ?", "relevant": ["hf_9354"], "chunk_id": "hf_9354", "overlap": 1.0}
+{"qid": "q187", "query": "What are the symptoms of Dandy-Walker malformation with intellectual disability, basal ganglia disease and seizures ?", "relevant": ["hf_12898"], "chunk_id": "hf_12898", "overlap": 1.0}
+{"qid": "q188", "query": "Is retinal arterial macroaneurysm with supravalvular pulmonic stenosis inherited ?", "relevant": ["hf_4690"], "chunk_id": "hf_4690", "overlap": 1.0}
+{"qid": "q189", "query": "What are the symptoms of Malaria ?", "relevant": ["hf_13190"], "chunk_id": "hf_13190", "overlap": 1.0}
+{"qid": "q190", "query": "What are the treatments for Noonan syndrome 3 ?", "relevant": ["hf_11087"], "chunk_id": "hf_11087", "overlap": 1.0}
+{"qid": "q191", "query": "What are the genetic changes related to GM3 synthase deficiency ?", "relevant": ["hf_6014"], "chunk_id": "hf_6014", "overlap": 1.0}
+{"qid": "q192", "query": "How many people are affected by spondyloepiphyseal dysplasia congenita ?", "relevant": ["hf_1898"], "chunk_id": "hf_1898", "overlap": 1.0}
+{"qid": "q193", "query": "What are the genetic changes related to 46,XX testicular disorder of sex development ?", "relevant": ["hf_5169"], "chunk_id": "hf_5169", "overlap": 1.0}
+{"qid": "q194", "query": "What is (are) Campylobacter Infections ?", "relevant": ["hf_7662"], "chunk_id": "hf_7662", "overlap": 1.0}
+{"qid": "q195", "query": "What are the treatments for Hutchinson-Gilford progeria syndrome ?", "relevant": ["hf_2736"], "chunk_id": "hf_2736", "overlap": 1.0}
+{"qid": "q196", "query": "What is (are) Usher Syndrome ?", "relevant": ["hf_7972"], "chunk_id": "hf_7972", "overlap": 1.0}
+{"qid": "q197", "query": "what research (or clinical trials) is being done for Prosopagnosia ?", "relevant": ["hf_55"], "chunk_id": "hf_55", "overlap": 1.0}
+{"qid": "q198", "query": "What causes Congenital hepatic fibrosis ?", "relevant": ["hf_12426"], "chunk_id": "hf_12426", "overlap": 1.0}
+{"qid": "q199", "query": "What are the treatments for Best vitelliform macular dystrophy ?", "relevant": ["hf_14960"], "chunk_id": "hf_14960", "overlap": 1.0}

@@ -1,0 +1,54 @@
+{"qid": "q0", "query": "What are the common physical issues that someone with this rare bone disease experiences?", "relevant": ["hf_11062"], "chunk_id": "hf_11062", "overlap": 0.714}
+{"qid": "q1", "query": "Can a child get this illness if their mom and dad do not have any health problems?", "relevant": ["hf_1895"], "chunk_id": "hf_1895", "overlap": 0.353}
+{"qid": "q2", "query": "When should I be worried enough to see a doctor about my head pain?", "relevant": ["hf_426"], "chunk_id": "hf_426", "overlap": 0.286}
+{"qid": "q3", "query": "Where can I go to find out if I have this condition?", "relevant": ["hf_12745"], "chunk_id": "hf_12745", "overlap": 0.091}
+{"qid": "q4", "query": "Can I get this disease if my mom and dad do not have any signs of it?", "relevant": ["hf_4840"], "chunk_id": "hf_4840", "overlap": 0.412}
+{"qid": "q5", "query": "What are the common signs of having too much of this specific nutrient in my system?", "relevant": ["hf_4302"], "chunk_id": "hf_4302", "overlap": 0.4}
+{"qid": "q6", "query": "Are there many individuals living with this health issue?", "relevant": ["hf_3908"], "chunk_id": "hf_3908", "overlap": 0.333}
+{"qid": "q7", "query": "Can I pass this blood problem down to my kids?", "relevant": ["hf_2405"], "chunk_id": "hf_2405", "overlap": 0.2}
+{"qid": "q8", "query": "How do doctors remove these growths found inside my head?", "relevant": ["hf_12662"], "chunk_id": "hf_12662", "overlap": 0.0}
+{"qid": "q9", "query": "Where do these itchy skin spots usually show up on the body?", "relevant": ["hf_1743"], "chunk_id": "hf_1743", "overlap": 0.333}
+{"qid": "q10", "query": "How do doctors figure out if someone has this rare inherited health problem?", "relevant": ["hf_11674"], "chunk_id": "hf_11674", "overlap": 0.308}
+{"qid": "q11", "query": "How can I tell if a child has this specific brain condition?", "relevant": ["hf_12731"], "chunk_id": "hf_12731", "overlap": 0.667}
+{"qid": "q12", "query": "Why does the male organ become bent or curved?", "relevant": ["hf_9494"], "chunk_id": "hf_9494", "overlap": 0.222}
+{"qid": "q13", "query": "Can a high protein reading in my blood mean something other than a tumor?", "relevant": ["hf_1481"], "chunk_id": "hf_1481", "overlap": 0.231}
+{"qid": "q14", "query": "How can I stop these hard lumps from developing inside my body?", "relevant": ["hf_10255"], "chunk_id": "hf_10255", "overlap": 0.0}
+{"qid": "q15", "query": "How does air pollution affect my breathing health?", "relevant": ["hf_7451"], "chunk_id": "hf_7451", "overlap": 0.125}
+{"qid": "q16", "query": "How can I fix the problem where I cannot lift my toes while walking?", "relevant": ["hf_537"], "chunk_id": "hf_537", "overlap": 0.077}
+{"qid": "q17", "query": "How do doctors fix this dangerous reaction caused by psychiatric medication?", "relevant": ["hf_505"], "chunk_id": "hf_505", "overlap": 0.0}
+{"qid": "q18", "query": "Which kinds of people usually get these sicknesses?", "relevant": ["hf_1594"], "chunk_id": "hf_1594", "overlap": 0.25}
+{"qid": "q19", "query": "How can doctors help people who have very low levels of acid in their urine?", "relevant": ["hf_3821"], "chunk_id": "hf_3821", "overlap": 0.133}
+{"qid": "q20", "query": "How common is this specific type of renal illness?", "relevant": ["hf_4078"], "chunk_id": "hf_4078", "overlap": 0.333}
+{"qid": "q21", "query": "Which age groups are most likely to get this disease?", "relevant": ["hf_8824"], "chunk_id": "hf_8824", "overlap": 0.4}
+{"qid": "q22", "query": "How can I tell if I am not getting enough rest?", "relevant": ["hf_10446"], "chunk_id": "hf_10446", "overlap": 0.6}
+{"qid": "q23", "query": "Who pays for the science exploring these mini strokes?", "relevant": ["hf_451"], "chunk_id": "hf_451", "overlap": 0.222}
+{"qid": "q24", "query": "How does my body turn what I eat into waste?", "relevant": ["hf_9762"], "chunk_id": "hf_9762", "overlap": 0.4}
+{"qid": "q25", "query": "Why does this condition lead to harmful waste gathering inside my head?", "relevant": ["hf_3469"], "chunk_id": "hf_3469", "overlap": 0.25}
+{"qid": "q26", "query": "Are those small bumps under my eyes dangerous or a sign of an illness?", "relevant": ["hf_12327"], "chunk_id": "hf_12327", "overlap": 0.286}
+{"qid": "q27", "query": "How can my doctor tell if I have this skin condition?", "relevant": ["hf_11234"], "chunk_id": "hf_11234", "overlap": 0.273}
+{"qid": "q28", "query": "What causes this illness and how do doctors treat it?", "relevant": ["hf_12081"], "chunk_id": "hf_12081", "overlap": 0.3}
+{"qid": "q29", "query": "When should I go to the hospital if I have this type of lump?", "relevant": ["hf_9487"], "chunk_id": "hf_9487", "overlap": 0.615}
+{"qid": "q30", "query": "Why should I get a plan that covers my doctor visits?", "relevant": ["hf_7412"], "chunk_id": "hf_7412", "overlap": 0.364}
+{"qid": "q31", "query": "How can doctors help someone living with this brain condition?", "relevant": ["hf_3856"], "chunk_id": "hf_3856", "overlap": 0.0}
+{"qid": "q32", "query": "What foods should I avoid to manage this condition?", "relevant": ["hf_7898"], "chunk_id": "hf_7898", "overlap": 0.556}
+{"qid": "q33", "query": "Can I get tested using only one pee sample instead of saving everything for an entire day?", "relevant": ["hf_10235"], "chunk_id": "hf_10235", "overlap": 0.353}
+{"qid": "q34", "query": "Can I get this disease if nobody else in my family has ever had it?", "relevant": ["hf_4895"], "chunk_id": "hf_4895", "overlap": 0.333}
+{"qid": "q35", "query": "How can I tell if someone has this rare genetic health problem?", "relevant": ["hf_13864"], "chunk_id": "hf_13864", "overlap": 0.5}
+{"qid": "q36", "query": "What health problems will someone with this genetic condition have?", "relevant": ["hf_14852"], "chunk_id": "hf_14852", "overlap": 0.5}
+{"qid": "q37", "query": "Can doctors fix this condition completely?", "relevant": ["hf_113"], "chunk_id": "hf_113", "overlap": 0.0}
+{"qid": "q38", "query": "How do I know if someone has this health problem?", "relevant": ["hf_13029"], "chunk_id": "hf_13029", "overlap": 0.4}
+{"qid": "q39", "query": "Can my kids get this brain swelling if I have it?", "relevant": ["hf_13805"], "chunk_id": "hf_13805", "overlap": 0.182}
+{"qid": "q40", "query": "Why does my body have trouble getting rid of those fatty substances?", "relevant": ["hf_2764"], "chunk_id": "hf_2764", "overlap": 0.25}
+{"qid": "q41", "query": "What kind of physical problems should I expect if I have this rare health condition?", "relevant": ["hf_12028"], "chunk_id": "hf_12028", "overlap": 0.5}
+{"qid": "q42", "query": "Why does my body have bad responses to common things like snacks or furry animals?", "relevant": ["hf_7463"], "chunk_id": "hf_7463", "overlap": 0.333}
+{"qid": "q43", "query": "Can I get this disease from my mother and father if they are healthy?", "relevant": ["hf_6015"], "chunk_id": "hf_6015", "overlap": 0.214}
+{"qid": "q44", "query": "Why does this condition lead to seizures and other medical issues?", "relevant": ["hf_4889"], "chunk_id": "hf_4889", "overlap": 0.364}
+{"qid": "q45", "query": "How do inherited issues with your ticker affect how it moves oxygen throughout your body?", "relevant": ["hf_2687"], "chunk_id": "hf_2687", "overlap": 0.077}
+{"qid": "q46", "query": "Can I get this vision problem from my parents?", "relevant": ["hf_3765"], "chunk_id": "hf_3765", "overlap": 0.222}
+{"qid": "q47", "query": "Can I find out if I carry this condition before having a baby?", "relevant": ["hf_13106"], "chunk_id": "hf_13106", "overlap": 0.167}
+{"qid": "q48", "query": "Will this health issue eventually stop me from being able to walk on my own?", "relevant": ["hf_5952"], "chunk_id": "hf_5952", "overlap": 0.133}
+{"qid": "q49", "query": "How can a physician tell if I have this skin condition?", "relevant": ["hf_1738"], "chunk_id": "hf_1738", "overlap": 0.545}
+{"qid": "q50", "query": "How can I tell if I am developing bad eyesight issues?", "relevant": ["hf_1577"], "chunk_id": "hf_1577", "overlap": 0.2}
+{"qid": "q51", "query": "Can I pass this illness down to my children if it runs in my family?", "relevant": ["hf_6720"], "chunk_id": "hf_6720", "overlap": 0.143}
+{"qid": "q52", "query": "Can drugs make me lose my ability to hear?", "relevant": ["hf_1647"], "chunk_id": "hf_1647", "overlap": 0.111}
+{"qid": "q53", "query": "Can a person get this disease from their mom and dad if neither of them has it?", "relevant": ["hf_6345"], "chunk_id": "hf_6345", "overlap": 0.235}

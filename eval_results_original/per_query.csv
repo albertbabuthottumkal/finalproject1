@@ -1,0 +1,601 @@
+qid,query,n_relevant,method,p@3,p@5,hit@5,r@5,rr
+q0,What are the symptoms of Spondylometaphyseal dysplasia Algerian type ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q0,What are the symptoms of Spondylometaphyseal dysplasia Algerian type ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q0,What are the symptoms of Spondylometaphyseal dysplasia Algerian type ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q1,Is aromatic l-amino acid decarboxylase deficiency inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q1,Is aromatic l-amino acid decarboxylase deficiency inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q1,Is aromatic l-amino acid decarboxylase deficiency inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q2,What is the outlook for Headache ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q2,What is the outlook for Headache ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q2,What is the outlook for Headache ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q3,How to diagnose Axenfeld-Rieger syndrome type 1 ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q3,How to diagnose Axenfeld-Rieger syndrome type 1 ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q3,How to diagnose Axenfeld-Rieger syndrome type 1 ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q4,Is IRAK-4 deficiency inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q4,Is IRAK-4 deficiency inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q4,Is IRAK-4 deficiency inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q5,What is (are) hypermethioninemia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q5,What is (are) hypermethioninemia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q5,What is (are) hypermethioninemia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q6,How many people are affected by corticosteroid-binding globulin deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q6,How many people are affected by corticosteroid-binding globulin deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q6,How many people are affected by corticosteroid-binding globulin deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q7,Is essential thrombocythemia inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q7,Is essential thrombocythemia inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q7,Is essential thrombocythemia inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q8,What is (are) Craniopharyngioma ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q8,What is (are) Craniopharyngioma ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q8,What is (are) Craniopharyngioma ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q9,What is (are) Psoriasis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q9,What is (are) Psoriasis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q9,What is (are) Psoriasis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q10,How to diagnose GM1 gangliosidosis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q10,How to diagnose GM1 gangliosidosis ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q10,How to diagnose GM1 gangliosidosis ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q11,What are the symptoms of Juvenile Huntington disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q11,What are the symptoms of Juvenile Huntington disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q11,What are the symptoms of Juvenile Huntington disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q12,What causes Peyronie's Disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q12,What causes Peyronie's Disease ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q12,What causes Peyronie's Disease ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q13,How to diagnose Prostate Cancer ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q13,How to diagnose Prostate Cancer ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q13,How to diagnose Prostate Cancer ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q14,What to do for Kidney Stones in Adults ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q14,What to do for Kidney Stones in Adults ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q14,What to do for Kidney Stones in Adults ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q15,Do you have information about Ozone,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q15,Do you have information about Ozone,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q15,Do you have information about Ozone,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q16,What are the treatments for Foot Drop ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q16,What are the treatments for Foot Drop ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q16,What are the treatments for Foot Drop ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q17,What are the treatments for Neuroleptic Malignant Syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q17,What are the treatments for Neuroleptic Malignant Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q17,What are the treatments for Neuroleptic Malignant Syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q18,What is (are) Leukemia ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q18,What is (are) Leukemia ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q18,What is (are) Leukemia ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q19,What are the treatments for renal hypouricemia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q19,What are the treatments for renal hypouricemia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q19,What are the treatments for renal hypouricemia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q20,How many people are affected by uromodulin-associated kidney disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q20,How many people are affected by uromodulin-associated kidney disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q20,How many people are affected by uromodulin-associated kidney disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q21,Who is at risk for Testicular Cancer? ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q21,Who is at risk for Testicular Cancer? ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q21,Who is at risk for Testicular Cancer? ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q22,What are the symptoms of Sleep Deprivation and Deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q22,What are the symptoms of Sleep Deprivation and Deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q22,What are the symptoms of Sleep Deprivation and Deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q23,what research (or clinical trials) is being done for Transient Ischemic Attack ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q23,what research (or clinical trials) is being done for Transient Ischemic Attack ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q23,what research (or clinical trials) is being done for Transient Ischemic Attack ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q24,What is (are) Dumping Syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q24,What is (are) Dumping Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q24,What is (are) Dumping Syndrome ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q25,What are the genetic changes related to Lafora progressive myoclonus epilepsy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q25,What are the genetic changes related to Lafora progressive myoclonus epilepsy ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q25,What are the genetic changes related to Lafora progressive myoclonus epilepsy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q26,What is (are) Syringoma ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q26,What is (are) Syringoma ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q26,What is (are) Syringoma ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q27,How to diagnose Cutaneous mastocytosis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q27,How to diagnose Cutaneous mastocytosis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q27,How to diagnose Cutaneous mastocytosis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q28,What is (are) Multicentric Castleman Disease ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q28,What is (are) Multicentric Castleman Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q28,What is (are) Multicentric Castleman Disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q29,What are the complications of Inguinal Hernia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q29,What are the complications of Inguinal Hernia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q29,What are the complications of Inguinal Hernia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q30,Do you have information about Health Insurance,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q30,Do you have information about Health Insurance,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q30,Do you have information about Health Insurance,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q31,What are the treatments for familial porencephaly ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q31,What are the treatments for familial porencephaly ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q31,What are the treatments for familial porencephaly ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q32,What is (are) Wilson Disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q32,What is (are) Wilson Disease ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q32,What is (are) Wilson Disease ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q33,How to diagnose Proteinuria ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q33,How to diagnose Proteinuria ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q33,How to diagnose Proteinuria ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q34,Is Larsen syndrome inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q34,Is Larsen syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q34,Is Larsen syndrome inherited ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q35,What are the symptoms of Syndactyly-polydactyly-earlobe syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q35,What are the symptoms of Syndactyly-polydactyly-earlobe syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q35,What are the symptoms of Syndactyly-polydactyly-earlobe syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q36,What are the symptoms of Familial hyperinsulinism ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q36,What are the symptoms of Familial hyperinsulinism ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.25
+q36,What are the symptoms of Familial hyperinsulinism ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q37,What are the treatments for Multiple System Atrophy with Orthostatic Hypotension ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q37,What are the treatments for Multiple System Atrophy with Orthostatic Hypotension ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q37,What are the treatments for Multiple System Atrophy with Orthostatic Hypotension ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q38,What are the symptoms of Dihydropyrimidine dehydrogenase deficiency ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q38,What are the symptoms of Dihydropyrimidine dehydrogenase deficiency ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q38,What are the symptoms of Dihydropyrimidine dehydrogenase deficiency ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q39,Is Hashimoto's encephalitis inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q39,Is Hashimoto's encephalitis inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q39,Is Hashimoto's encephalitis inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q40,What are the genetic changes related to cholesteryl ester storage disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q40,What are the genetic changes related to cholesteryl ester storage disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q40,What are the genetic changes related to cholesteryl ester storage disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q41,What are the symptoms of Corneodermatoosseous syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q41,What are the symptoms of Corneodermatoosseous syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q41,What are the symptoms of Corneodermatoosseous syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q42,What is (are) Allergy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q42,What is (are) Allergy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q42,What is (are) Allergy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q43,Is GM3 synthase deficiency inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q43,Is GM3 synthase deficiency inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q43,Is GM3 synthase deficiency inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q44,What are the genetic changes related to ring chromosome 20 syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q44,What are the genetic changes related to ring chromosome 20 syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q44,What are the genetic changes related to ring chromosome 20 syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q45,What is (are) familial dilated cardiomyopathy ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q45,What is (are) familial dilated cardiomyopathy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q45,What is (are) familial dilated cardiomyopathy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q46,Is choroideremia inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q46,Is choroideremia inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q46,Is choroideremia inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q47,How to diagnose Peters plus syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q47,How to diagnose Peters plus syndrome ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q47,How to diagnose Peters plus syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q48,What is (are) inclusion body myopathy 2 ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q48,What is (are) inclusion body myopathy 2 ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q48,What is (are) inclusion body myopathy 2 ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q49,What are the symptoms of Psoriasis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q49,What are the symptoms of Psoriasis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q49,What are the symptoms of Psoriasis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q50,What are the symptoms of Cataract ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q50,What are the symptoms of Cataract ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q50,What are the symptoms of Cataract ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q51,Is Arts syndrome inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q51,Is Arts syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q51,Is Arts syndrome inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q52,What causes Hearing Loss ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q52,What causes Hearing Loss ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q52,What causes Hearing Loss ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q53,Is laryngo-onycho-cutaneous syndrome inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q53,Is laryngo-onycho-cutaneous syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q53,Is laryngo-onycho-cutaneous syndrome inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q54,What are the symptoms of Loeys-Dietz syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q54,What are the symptoms of Loeys-Dietz syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q54,What are the symptoms of Loeys-Dietz syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q55,What is (are) mucopolysaccharidosis type II ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q55,What is (are) mucopolysaccharidosis type II ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q55,What is (are) mucopolysaccharidosis type II ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q56,How to prevent Polycythemia Vera ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q56,How to prevent Polycythemia Vera ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q56,How to prevent Polycythemia Vera ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q57,Is infantile-onset ascending hereditary spastic paralysis inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q57,Is infantile-onset ascending hereditary spastic paralysis inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q57,Is infantile-onset ascending hereditary spastic paralysis inherited ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q58,What is (are) Shapiro syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q58,What is (are) Shapiro syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q58,What is (are) Shapiro syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q59,what research (or clinical trials) is being done for Tropical Spastic Paraparesis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q59,what research (or clinical trials) is being done for Tropical Spastic Paraparesis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q59,what research (or clinical trials) is being done for Tropical Spastic Paraparesis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q60,How to diagnose Charcot-Marie-Tooth disease type 2F ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q60,How to diagnose Charcot-Marie-Tooth disease type 2F ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q60,How to diagnose Charcot-Marie-Tooth disease type 2F ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q61,What is (are) Insomnia ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q61,What is (are) Insomnia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q61,What is (are) Insomnia ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q62,What is (are) Wilson Disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q62,What is (are) Wilson Disease ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q62,What is (are) Wilson Disease ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q63,What is (are) leukocyte adhesion deficiency type 1 ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q63,What is (are) leukocyte adhesion deficiency type 1 ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q63,What is (are) leukocyte adhesion deficiency type 1 ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q64,What is (are) GLUT1 deficiency syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q64,What is (are) GLUT1 deficiency syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q64,What is (are) GLUT1 deficiency syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q65,What is (are) High Blood Pressure ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q65,What is (are) High Blood Pressure ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q65,What is (are) High Blood Pressure ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q66,What are the treatments for National Hormone and Pituitary Program (NHPP): Information for People Treated with Pituitary Human Growth Hormone (Comprehensive Report) ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q66,What are the treatments for National Hormone and Pituitary Program (NHPP): Information for People Treated with Pituitary Human Growth Hormone (Comprehensive Report) ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q66,What are the treatments for National Hormone and Pituitary Program (NHPP): Information for People Treated with Pituitary Human Growth Hormone (Comprehensive Report) ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q67,What is (are) Char syndrome ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q67,What is (are) Char syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q67,What is (are) Char syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q68,What causes Gerstmann-Straussler-Scheinker disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q68,What causes Gerstmann-Straussler-Scheinker disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q68,What causes Gerstmann-Straussler-Scheinker disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q69,How to diagnose Heart Valve Disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q69,How to diagnose Heart Valve Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q69,How to diagnose Heart Valve Disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q70,What are the treatments for Diabetic Heart Disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q70,What are the treatments for Diabetic Heart Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q70,What are the treatments for Diabetic Heart Disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q71,What is (are) Brachydactyly type C ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q71,What is (are) Brachydactyly type C ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q71,What is (are) Brachydactyly type C ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q72,What is (are) Turner syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q72,What is (are) Turner syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q72,What is (are) Turner syndrome ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q73,What causes Glomerular Diseases ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q73,What causes Glomerular Diseases ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q73,What causes Glomerular Diseases ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q74,How many people are affected by essential pentosuria ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q74,How many people are affected by essential pentosuria ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q74,How many people are affected by essential pentosuria ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q75,What are the symptoms of Bartter syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q75,What are the symptoms of Bartter syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q75,What are the symptoms of Bartter syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q76,What is (are) Stroke ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q76,What is (are) Stroke ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q76,What is (are) Stroke ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q77,What are the treatments for Megalencephaly ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q77,What are the treatments for Megalencephaly ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q77,What are the treatments for Megalencephaly ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q78,What causes Primrose syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q78,What causes Primrose syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q78,What causes Primrose syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q79,What are the treatments for Stve-Wiedemann syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q79,What are the treatments for Stve-Wiedemann syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q79,What are the treatments for Stve-Wiedemann syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q80,What are the symptoms of Feingold syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q80,What are the symptoms of Feingold syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q80,What are the symptoms of Feingold syndrome ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q81,How many people are affected by autoimmune Addison disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q81,How many people are affected by autoimmune Addison disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q81,How many people are affected by autoimmune Addison disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q82,What are the symptoms of Parkinson's Disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q82,What are the symptoms of Parkinson's Disease ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q82,What are the symptoms of Parkinson's Disease ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q83,What are the symptoms of ADULT syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q83,What are the symptoms of ADULT syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q83,What are the symptoms of ADULT syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q84,What are the treatments for uromodulin-associated kidney disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q84,What are the treatments for uromodulin-associated kidney disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q84,What are the treatments for uromodulin-associated kidney disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q85,What are the symptoms of Catecholaminergic polymorphic ventricular tachycardia ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q85,What are the symptoms of Catecholaminergic polymorphic ventricular tachycardia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q85,What are the symptoms of Catecholaminergic polymorphic ventricular tachycardia ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q86,How to diagnose Osteoporosis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q86,How to diagnose Osteoporosis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q86,How to diagnose Osteoporosis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q87,How many people are affected by recombinant 8 syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q87,How many people are affected by recombinant 8 syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q87,How many people are affected by recombinant 8 syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q88,What are the treatments for ring chromosome 20 syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q88,What are the treatments for ring chromosome 20 syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q88,What are the treatments for ring chromosome 20 syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q89,What is (are) Connective Tissue Disorders ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q89,What is (are) Connective Tissue Disorders ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q89,What is (are) Connective Tissue Disorders ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q90,What is (are) Oral leukoplakia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q90,What is (are) Oral leukoplakia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q90,What is (are) Oral leukoplakia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q91,What are the symptoms of Naegeli syndrome ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q91,What are the symptoms of Naegeli syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q91,What are the symptoms of Naegeli syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q92,What are the genetic changes related to cap myopathy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q92,What are the genetic changes related to cap myopathy ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.25
+q92,What are the genetic changes related to cap myopathy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q93,What are the genetic changes related to Klippel-Trenaunay syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q93,What are the genetic changes related to Klippel-Trenaunay syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q93,What are the genetic changes related to Klippel-Trenaunay syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q94,How many people are affected by adenosine monophosphate deaminase deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q94,How many people are affected by adenosine monophosphate deaminase deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q94,How many people are affected by adenosine monophosphate deaminase deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q95,What are the treatments for Weaver syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q95,What are the treatments for Weaver syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q95,What are the treatments for Weaver syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q96,Is abetalipoproteinemia inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q96,Is abetalipoproteinemia inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q96,Is abetalipoproteinemia inherited ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q97,What are the symptoms of Fanconi like syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q97,What are the symptoms of Fanconi like syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q97,What are the symptoms of Fanconi like syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q98,What are the genetic changes related to fibrochondrogenesis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q98,What are the genetic changes related to fibrochondrogenesis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q98,What are the genetic changes related to fibrochondrogenesis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q99,What is (are) Cap myopathy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q99,What is (are) Cap myopathy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q99,What is (are) Cap myopathy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q100,"What are the symptoms of Muscular dystrophy, congenital, merosin-positive ?",1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q100,"What are the symptoms of Muscular dystrophy, congenital, merosin-positive ?",1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q100,"What are the symptoms of Muscular dystrophy, congenital, merosin-positive ?",1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q101,What is (are) Pulmonary alveolar proteinosis acquired ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q101,What is (are) Pulmonary alveolar proteinosis acquired ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q101,What is (are) Pulmonary alveolar proteinosis acquired ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q102,How to diagnose Peripheral Arterial Disease (P.A.D.) ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q102,How to diagnose Peripheral Arterial Disease (P.A.D.) ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q102,How to diagnose Peripheral Arterial Disease (P.A.D.) ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q103,What causes Sleep Apnea ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q103,What causes Sleep Apnea ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q103,What causes Sleep Apnea ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q104,What are the symptoms of Nodular nonsuppurative panniculitis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q104,What are the symptoms of Nodular nonsuppurative panniculitis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q104,What are the symptoms of Nodular nonsuppurative panniculitis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q105,Is Duane-radial ray syndrome inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q105,Is Duane-radial ray syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q105,Is Duane-radial ray syndrome inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q106,What are the symptoms of Urine Blockage in Newborns ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q106,What are the symptoms of Urine Blockage in Newborns ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q106,What are the symptoms of Urine Blockage in Newborns ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q107,What are the symptoms of Split hand foot malformation ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q107,What are the symptoms of Split hand foot malformation ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q107,What are the symptoms of Split hand foot malformation ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q108,Is essential tremor inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q108,Is essential tremor inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q108,Is essential tremor inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q109,What are the genetic changes related to Weyers acrofacial dysostosis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q109,What are the genetic changes related to Weyers acrofacial dysostosis ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q109,What are the genetic changes related to Weyers acrofacial dysostosis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q110,What is (are) Sexual Assault ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q110,What is (are) Sexual Assault ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q110,What is (are) Sexual Assault ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q111,What are the genetic changes related to familial paroxysmal nonkinesigenic dyskinesia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q111,What are the genetic changes related to familial paroxysmal nonkinesigenic dyskinesia ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q111,What are the genetic changes related to familial paroxysmal nonkinesigenic dyskinesia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q112,What is (are) Stickler syndrome ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q112,What is (are) Stickler syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q112,What is (are) Stickler syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q113,What are the symptoms of Paroxysmal cold hemoglobinuria ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q113,What are the symptoms of Paroxysmal cold hemoglobinuria ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q113,What are the symptoms of Paroxysmal cold hemoglobinuria ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q114,What are the symptoms of Johnston Aarons Schelley syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q114,What are the symptoms of Johnston Aarons Schelley syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q114,What are the symptoms of Johnston Aarons Schelley syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q115,What to do for Foodborne Illnesses ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q115,What to do for Foodborne Illnesses ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q115,What to do for Foodborne Illnesses ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q116,What are the genetic changes related to Blau syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q116,What are the genetic changes related to Blau syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q116,What are the genetic changes related to Blau syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q117,What are the treatments for Tietze syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q117,What are the treatments for Tietze syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q117,What are the treatments for Tietze syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q118,What are the genetic changes related to spinal muscular atrophy with respiratory distress type 1 ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q118,What are the genetic changes related to spinal muscular atrophy with respiratory distress type 1 ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q118,What are the genetic changes related to spinal muscular atrophy with respiratory distress type 1 ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q119,What is (are) Familial hemiplegic migraine ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q119,What is (are) Familial hemiplegic migraine ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q119,What is (are) Familial hemiplegic migraine ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q120,What are the symptoms of Hypertrichosis lanuginosa congenita ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q120,What are the symptoms of Hypertrichosis lanuginosa congenita ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q120,What are the symptoms of Hypertrichosis lanuginosa congenita ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q121,What are the treatments for FG syndrome ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q121,What are the treatments for FG syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q121,What are the treatments for FG syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q122,What is the outlook for Polymyositis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q122,What is the outlook for Polymyositis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q122,What is the outlook for Polymyositis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q123,How many people are affected by MECP2 duplication syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q123,How many people are affected by MECP2 duplication syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q123,How many people are affected by MECP2 duplication syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q124,What are the treatments for Potocki-Shaffer syndrome ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q124,What are the treatments for Potocki-Shaffer syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q124,What are the treatments for Potocki-Shaffer syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q125,What is (are) Generalized Gangliosidoses ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q125,What is (are) Generalized Gangliosidoses ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q125,What is (are) Generalized Gangliosidoses ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q126,What are the symptoms of Aicardi-Goutieres syndrome type 3 ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q126,What are the symptoms of Aicardi-Goutieres syndrome type 3 ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q126,What are the symptoms of Aicardi-Goutieres syndrome type 3 ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q127,Is erythrokeratodermia variabilis et progressiva inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q127,Is erythrokeratodermia variabilis et progressiva inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q127,Is erythrokeratodermia variabilis et progressiva inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q128,Is ALG6-congenital disorder of glycosylation inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q128,Is ALG6-congenital disorder of glycosylation inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q128,Is ALG6-congenital disorder of glycosylation inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q129,What are the treatments for spastic paraplegia type 31 ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q129,What are the treatments for spastic paraplegia type 31 ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q129,What are the treatments for spastic paraplegia type 31 ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q130,What is (are) Anxiety Disorders ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q130,What is (are) Anxiety Disorders ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q130,What is (are) Anxiety Disorders ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q131,What are the treatments for acatalasemia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q131,What are the treatments for acatalasemia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q131,What are the treatments for acatalasemia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q132,What causes Medullary Sponge Kidney ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q132,What causes Medullary Sponge Kidney ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q132,What causes Medullary Sponge Kidney ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q133,What are the treatments for Limited cutaneous systemic sclerosis ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q133,What are the treatments for Limited cutaneous systemic sclerosis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q133,What are the treatments for Limited cutaneous systemic sclerosis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q134,What is (are) Spinocerebellar ataxia 15 ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q134,What is (are) Spinocerebellar ataxia 15 ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q134,What is (are) Spinocerebellar ataxia 15 ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q135,What are the treatments for phosphoglycerate mutase deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q135,What are the treatments for phosphoglycerate mutase deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q135,What are the treatments for phosphoglycerate mutase deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q136,What is (are) congenital plasminogen deficiency ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q136,What is (are) congenital plasminogen deficiency ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q136,What is (are) congenital plasminogen deficiency ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q137,What are the symptoms of Weyers ulnar ray/oligodactyly syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q137,What are the symptoms of Weyers ulnar ray/oligodactyly syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q137,What are the symptoms of Weyers ulnar ray/oligodactyly syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q138,What is (are) Childhood Central Nervous System Embryonal Tumors ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q138,What is (are) Childhood Central Nervous System Embryonal Tumors ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q138,What is (are) Childhood Central Nervous System Embryonal Tumors ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q139,How many people are affected by cold-induced sweating syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q139,How many people are affected by cold-induced sweating syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q139,How many people are affected by cold-induced sweating syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q140,What are the symptoms of Frias syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q140,What are the symptoms of Frias syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q140,What are the symptoms of Frias syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q141,Do you have information about Tsunamis,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q141,Do you have information about Tsunamis,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q141,Do you have information about Tsunamis,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q142,What are the genetic changes related to glycogen storage disease type IV ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q142,What are the genetic changes related to glycogen storage disease type IV ?,1,FAISS dense,0.0,0.0,0.0,0.0,0.0
+q142,What are the genetic changes related to glycogen storage disease type IV ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q143,What are the treatments for Stevens-Johnson syndrome/toxic epidermal necrolysis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q143,What are the treatments for Stevens-Johnson syndrome/toxic epidermal necrolysis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q143,What are the treatments for Stevens-Johnson syndrome/toxic epidermal necrolysis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q144,What are the treatments for essential thrombocythemia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q144,What are the treatments for essential thrombocythemia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q144,What are the treatments for essential thrombocythemia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q145,How many people are affected by 5-alpha reductase deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q145,How many people are affected by 5-alpha reductase deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q145,How many people are affected by 5-alpha reductase deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q146,What is (are) WaterhouseFriderichsen syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q146,What is (are) WaterhouseFriderichsen syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q146,What is (are) WaterhouseFriderichsen syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q147,What are the symptoms of Dumping Syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q147,What are the symptoms of Dumping Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q147,What are the symptoms of Dumping Syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q148,What to do for Growth Failure in Children with Chronic Kidney Disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q148,What to do for Growth Failure in Children with Chronic Kidney Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q148,What to do for Growth Failure in Children with Chronic Kidney Disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q149,Is heterotaxy syndrome inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q149,Is heterotaxy syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q149,Is heterotaxy syndrome inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q150,What is (are) Wyburn Mason's syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q150,What is (are) Wyburn Mason's syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q150,What is (are) Wyburn Mason's syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q151,What causes Kidney Dysplasia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q151,What causes Kidney Dysplasia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q151,What causes Kidney Dysplasia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q152,Do you have information about Antioxidants,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q152,Do you have information about Antioxidants,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q152,Do you have information about Antioxidants,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q153,What causes What I need to know about Diverticular Disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q153,What causes What I need to know about Diverticular Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q153,What causes What I need to know about Diverticular Disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q154,Is GM1 gangliosidosis inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q154,Is GM1 gangliosidosis inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q154,Is GM1 gangliosidosis inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q155,What is (are) bradyopsia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q155,What is (are) bradyopsia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q155,What is (are) bradyopsia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q156,How many people are affected by juvenile myoclonic epilepsy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q156,How many people are affected by juvenile myoclonic epilepsy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q156,How many people are affected by juvenile myoclonic epilepsy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q157,Is cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q157,Is cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q157,Is cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy inherited ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.2
+q158,what research (or clinical trials) is being done for Pancreatic Cancer ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q158,what research (or clinical trials) is being done for Pancreatic Cancer ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q158,what research (or clinical trials) is being done for Pancreatic Cancer ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q159,What are the symptoms of Male Breast Cancer ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q159,What are the symptoms of Male Breast Cancer ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q159,What are the symptoms of Male Breast Cancer ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q160,What are the treatments for Skin Cancer ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q160,What are the treatments for Skin Cancer ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q160,What are the treatments for Skin Cancer ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q161,What are the symptoms of Microcystic adnexal carcinoma ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q161,What are the symptoms of Microcystic adnexal carcinoma ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q161,What are the symptoms of Microcystic adnexal carcinoma ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q162,what research (or clinical trials) is being done for Diabetic Neuropathy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q162,what research (or clinical trials) is being done for Diabetic Neuropathy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q162,what research (or clinical trials) is being done for Diabetic Neuropathy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q163,What is (are) Hemangioma thrombocytopenia syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q163,What is (are) Hemangioma thrombocytopenia syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q163,What is (are) Hemangioma thrombocytopenia syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q164,Is bladder cancer inherited ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q164,Is bladder cancer inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q164,Is bladder cancer inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q165,What are the genetic changes related to factor XIII deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q165,What are the genetic changes related to factor XIII deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q165,What are the genetic changes related to factor XIII deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q166,How to diagnose Cardiogenic Shock ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q166,How to diagnose Cardiogenic Shock ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q166,How to diagnose Cardiogenic Shock ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q167,What are the treatments for infantile neuroaxonal dystrophy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q167,What are the treatments for infantile neuroaxonal dystrophy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q167,What are the treatments for infantile neuroaxonal dystrophy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q168,What is (are) Klinefelter syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q168,What is (are) Klinefelter syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q168,What is (are) Klinefelter syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q169,What is (are) Nuclear Gene-Encoded Leigh Syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q169,What is (are) Nuclear Gene-Encoded Leigh Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q169,What is (are) Nuclear Gene-Encoded Leigh Syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q170,What is (are) Genetic Disorders ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.25
+q170,What is (are) Genetic Disorders ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q170,What is (are) Genetic Disorders ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q171,What is (are) Pregnancy and Thyroid Disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q171,What is (are) Pregnancy and Thyroid Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q171,What is (are) Pregnancy and Thyroid Disease ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q172,What causes Low Vision ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q172,What causes Low Vision ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q172,What causes Low Vision ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q173,Is Lesch-Nyhan syndrome inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q173,Is Lesch-Nyhan syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q173,Is Lesch-Nyhan syndrome inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q174,Is triple X syndrome inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q174,Is triple X syndrome inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q174,Is triple X syndrome inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q175,What is (are) What I need to know about Interstitial Cystitis/Painful Bladder Syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q175,What is (are) What I need to know about Interstitial Cystitis/Painful Bladder Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q175,What is (are) What I need to know about Interstitial Cystitis/Painful Bladder Syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q176,Do you have information about Premature Babies,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q176,Do you have information about Premature Babies,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q176,Do you have information about Premature Babies,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q177,What is (are) Parasites - Trichuriasis (also known as Whipworm Infection) ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q177,What is (are) Parasites - Trichuriasis (also known as Whipworm Infection) ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q177,What is (are) Parasites - Trichuriasis (also known as Whipworm Infection) ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q178,What are the genetic changes related to MPV17-related hepatocerebral mitochondrial DNA depletion syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q178,What are the genetic changes related to MPV17-related hepatocerebral mitochondrial DNA depletion syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q178,What are the genetic changes related to MPV17-related hepatocerebral mitochondrial DNA depletion syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q179,What is (are) Anemia of Inflammation and Chronic Disease ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q179,What is (are) Anemia of Inflammation and Chronic Disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q179,What is (are) Anemia of Inflammation and Chronic Disease ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q180,What are the symptoms of Von Hippel-Lindau disease ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q180,What are the symptoms of Von Hippel-Lindau disease ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q180,What are the symptoms of Von Hippel-Lindau disease ?,1,Hybrid RRF,0.0,0.2,1.0,1.0,0.25
+q181,What is the outlook for Central Cord Syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q181,What is the outlook for Central Cord Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q181,What is the outlook for Central Cord Syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q182,"What are the symptoms of Short stature syndrome, Brussels type ?",1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q182,"What are the symptoms of Short stature syndrome, Brussels type ?",1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q182,"What are the symptoms of Short stature syndrome, Brussels type ?",1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q183,What causes Bronchiolitis obliterans organizing pneumonia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q183,What causes Bronchiolitis obliterans organizing pneumonia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q183,What causes Bronchiolitis obliterans organizing pneumonia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q184,Is carnitine palmitoyltransferase I deficiency inherited ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q184,Is carnitine palmitoyltransferase I deficiency inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q184,Is carnitine palmitoyltransferase I deficiency inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q185,What is (are) Emanuel syndrome ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q185,What is (are) Emanuel syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q185,What is (are) Emanuel syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.5
+q186,How many people are affected by Zollinger-Ellison Syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q186,How many people are affected by Zollinger-Ellison Syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q186,How many people are affected by Zollinger-Ellison Syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q187,"What are the symptoms of Dandy-Walker malformation with intellectual disability, basal ganglia disease and seizures ?",1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q187,"What are the symptoms of Dandy-Walker malformation with intellectual disability, basal ganglia disease and seizures ?",1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q187,"What are the symptoms of Dandy-Walker malformation with intellectual disability, basal ganglia disease and seizures ?",1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q188,Is retinal arterial macroaneurysm with supravalvular pulmonic stenosis inherited ?,1,BM25 sparse,0.0,0.2,1.0,1.0,0.2
+q188,Is retinal arterial macroaneurysm with supravalvular pulmonic stenosis inherited ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q188,Is retinal arterial macroaneurysm with supravalvular pulmonic stenosis inherited ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q189,What are the symptoms of Malaria ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q189,What are the symptoms of Malaria ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q189,What are the symptoms of Malaria ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,0.3333
+q190,What are the treatments for Noonan syndrome 3 ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.3333
+q190,What are the treatments for Noonan syndrome 3 ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q190,What are the treatments for Noonan syndrome 3 ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q191,What are the genetic changes related to GM3 synthase deficiency ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q191,What are the genetic changes related to GM3 synthase deficiency ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q191,What are the genetic changes related to GM3 synthase deficiency ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q192,How many people are affected by spondyloepiphyseal dysplasia congenita ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q192,How many people are affected by spondyloepiphyseal dysplasia congenita ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q192,How many people are affected by spondyloepiphyseal dysplasia congenita ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q193,"What are the genetic changes related to 46,XX testicular disorder of sex development ?",1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q193,"What are the genetic changes related to 46,XX testicular disorder of sex development ?",1,FAISS dense,0.3333,0.2,1.0,1.0,0.3333
+q193,"What are the genetic changes related to 46,XX testicular disorder of sex development ?",1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q194,What is (are) Campylobacter Infections ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q194,What is (are) Campylobacter Infections ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q194,What is (are) Campylobacter Infections ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q195,What are the treatments for Hutchinson-Gilford progeria syndrome ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q195,What are the treatments for Hutchinson-Gilford progeria syndrome ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q195,What are the treatments for Hutchinson-Gilford progeria syndrome ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q196,What is (are) Usher Syndrome ?,1,BM25 sparse,0.0,0.0,0.0,0.0,0.0
+q196,What is (are) Usher Syndrome ?,1,FAISS dense,0.0,0.2,1.0,1.0,0.2
+q196,What is (are) Usher Syndrome ?,1,Hybrid RRF,0.0,0.0,0.0,0.0,0.0
+q197,what research (or clinical trials) is being done for Prosopagnosia ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q197,what research (or clinical trials) is being done for Prosopagnosia ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q197,what research (or clinical trials) is being done for Prosopagnosia ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q198,What causes Congenital hepatic fibrosis ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,1.0
+q198,What causes Congenital hepatic fibrosis ?,1,FAISS dense,0.3333,0.2,1.0,1.0,0.5
+q198,What causes Congenital hepatic fibrosis ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0
+q199,What are the treatments for Best vitelliform macular dystrophy ?,1,BM25 sparse,0.3333,0.2,1.0,1.0,0.5
+q199,What are the treatments for Best vitelliform macular dystrophy ?,1,FAISS dense,0.3333,0.2,1.0,1.0,1.0
+q199,What are the treatments for Best vitelliform macular dystrophy ?,1,Hybrid RRF,0.3333,0.2,1.0,1.0,1.0

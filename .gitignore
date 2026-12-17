@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+
+# Large generated datasets & vector/BM25 indexes (>100 MB)
+data/indexes/*.bin
+data/indexes/*.pkl
+data/indexes/*.npy
+data/indexes/_emb_checkpoint_idx.txt
+data/processed/*.json
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
