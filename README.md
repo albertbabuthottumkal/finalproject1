@@ -252,3 +252,19 @@ This section documents the features added in the **80% Milestone** build:
 | 6 | **Confidence Score Display** | Each fused candidate in the evidence expander shows a `st.progress` bar proportional to its RRF score. An overall retrieval confidence badge (🟢 High / 🟡 Medium / 🔴 Low) is displayed above each response, based on the top fused score threshold. |
 | 7 | **Conversation Clear & New Session Button** | "🔄 New Session" button in sidebar clears `messages`, `analytics`, `feedback`, and `suggested_query` from session state, then calls `st.rerun()`. The legacy "🗑️ Clear Conversation" button is retained. |
 | 8 | **Knowledge Base Info Panel** | Collapsible "📚 Knowledge Base" section in sidebar displays total indexed chunks (from `data/indexes/kb_info.json` or falls back to FAISS index mtime/size), embedding model name, last indexed date, and index size via `st.metric`. |
+
+---
+
+## 100% Milestone Features
+
+This section documents the final **100% Milestone** additions (see [PROJECT_100_PERCENT_SUMMARY.md](PROJECT_100_PERCENT_SUMMARY.md) for the complete architectural & benchmark overview):
+
+| # | Feature | Description |
+|---|---------|-------------|
+| 1 | **Full MedQuAD Corpus Scaling (216K)** | `scripts/build_full_indexes.py` resumable, checkpointed indexer scaled FAISS and BM25 indexes from 15,000 to all **216,102** medical QA chunks. |
+| 2 | **Clinical Critic Agent** | `safety/clinical_critic.py` (`ClinicalCriticAgent`) audits generated answers against retrieved evidence and checks non-diagnostic/non-prescriptive compliance, displaying a verification badge in `app.py`. |
+| 3 | **Cross-Encoder Reranker** | `retrieval/reranker.py` (`CrossEncoderReranker`) re-scores top RRF candidates jointly with the user query using `cross-encoder/ms-marco-MiniLM-L-6-v2` (with sidebar toggle). |
+| 4 | **Agentic Retrieval Planner** | `retrieval/query_planner.py` (`AgenticRetrievalPlanner`) decomposes compound multi-part queries into focused sub-queries and merges deduplicated Hybrid RAG results. |
+| 5 | **HL7 / FHIR R4 EHR Export** | `utils/report_exporter.py` (`export_conversation_fhir`) exports consultation sessions as HL7 FHIR R4 `Bundle` (`DiagnosticReport` + `Communication`) JSON via the sidebar. |
+| 6 | **Docker Containerization** | Added `Dockerfile` (`python:3.11-slim` + `ffmpeg`), `docker-compose.yml`, and `.dockerignore` for one-command deployment (`docker compose up --build`). |
+
